@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Home - Book Store</title>
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap@4.4.1/dist/css/bootstrap.min.css"
+      integrity="sha384-Vkoo8x4CGsO3+Hhxv8T/Q5PaXtkKtu6ug5TOeNV6gBiFeWPGFN9MuhOf23Q9Ifjh"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="assets/page/home.css">
+    <style>
+      body {
+        background-color: #f8f9fa;
+        padding: 20px;
+      }
+      .table-container {
+        background-color: white;
+        border-radius: 8px;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+        padding: 20px;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Navigation Bar -->
+    <nav class="mb-4 text-center">
+      <a href="Home.html" class="text-decoration-none mx-2 active"
+        ><b>Home</b></a
+      >
+      | <a href="Add Book.html" class="text-decoration-none mx-2">Add Book</a> |
+      <a href="Add Category.html" class="text-decoration-none mx-2"
+        >Add Category</a
+      >
+      |
+      <a href="Add Author.html" class="text-decoration-none mx-2">Add Author</a>
+      |
+      <a href="login.html" class="text-decoration-none mx-2 text-danger">Logout</a>
+    </nav>
+
+    <!-- Books Table -->
+    <div class="table-container mx-auto" style="max-width: 1000px">
+      <h2 class="mb-4 text-center">Books Inventory</h2>
+      <table class="table table-striped table-hover">
+        <thead class="table-dark">
+          <tr>
+            <th scope="col">Book ID</th>
+            <th scope="col">Book Name</th>
+            <th scope="col">Category</th>
+            <th scope="col">Book Type</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>001</td>
+            <td>The Great Gatsby</td>
+            <td>Fiction</td>
+            <td>Hardcover</td>
+          </tr>
+          <tr>
+            <td>002</td>
+            <td>To Kill a Mockingbird</td>
+            <td>Fiction</td>
+            <td>Paperback</td>
+          </tr>
+          <tr>
+            <td>003</td>
+            <td>1984</td>
+            <td>Science Fiction</td>
+            <td>Hardcover</td>
+          </tr>
+          <tr>
+            <td>004</td>
+            <td>Python Programming</td>
+            <td>Technology</td>
+            <td>Paperback</td>
+          </tr>
+          <tr>
+            <td>005</td>
+            <td>Sapiens</td>
+            <td>Non-Fiction</td>
+            <td>Hardcover</td>
+          </tr>
+          <tr>
+            <td>006</td>
+            <td>The Hobbit</td>
+            <td>Fantasy</td>
+            <td>Paperback</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <script
+      src="https://code.jquery.com/jquery-3.4.1.slim.min.js"
+      integrity="sha384-J6qa4849blE2+poT4WnyKhv5vZF5SrPo0iEjwBvKU7imGFAV0wwj1yYfoRSJoZ+n"
+      crossorigin="anonymous"
+    ></script>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@4.4.1/dist/js/bootstrap.min.js"
+      integrity="sha384-wfSDF2e50Y2D+p3pyramid+jZrN4jZr660feJKN57Z+oyHQaRZ4VveIqLBWik5utRzQkQrO4"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>
